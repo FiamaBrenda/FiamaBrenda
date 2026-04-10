@@ -11,10 +11,7 @@
 </div>
 
 <div align="center"><br>
-  <h2>Contador de visitas</h2> 
-  
-  ![Visitor Count](https://profile-counter.glitch.me/fiamabrenda/count.svg)
- </div><br>
+
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
